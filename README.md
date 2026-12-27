@@ -11,6 +11,7 @@ Each topic has a matching folder in both languages so the same exercise can be s
 | 04 | Strings | `java/04-strings` | `python/04-strings` |
 | 05 | Arrays / lists | `java/05-arrays` | `python/05-arrays` |
 | 06 | String and array problems | `java/06-problems` | `python/06-problems` |
+| 07 | Class members (static/instance, constructors, blocks) | `java/07-class-members` | `python/07-class-members` |
 
 ## Running
 
